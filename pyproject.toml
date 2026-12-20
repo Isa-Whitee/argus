@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "argus-hud"
+version = "0.1.0"
+description = "Real-time, on-device computer vision HUD for Apple Silicon"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "opencv-python>=4.10",
+  "numpy>=2.0",
+  "psutil>=6.0",
+  "pyobjc-framework-AVFoundation>=11.0 ; sys_platform == 'darwin'",
+  "torch>=2.5",
+  "ultralytics>=8.3",
+  "coremltools>=8.0",
+  "scipy>=1.11",
+  "pyobjc-framework-Vision>=11.0 ; sys_platform == 'darwin'",
+  "pyobjc-framework-Quartz>=11.0 ; sys_platform == 'darwin'",
+  "PySide6>=6.8",
+  "open_clip_torch>=2.24",
+  "anthropic>=2.23",
+  "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+argus = "argus.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["argus*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: loads neural network models (deselect with -m 'not slow')"]

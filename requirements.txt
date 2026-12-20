@@ -1,0 +1,29 @@
+# Phase 1 — live video pipeline
+opencv-python>=4.10
+numpy>=2.0
+psutil>=6.0
+pyobjc-framework-AVFoundation>=11.0 ; sys_platform == "darwin"
+
+# Phase 2 — object detection
+torch>=2.5                 # PyTorch; uses the Apple GPU through MPS (Metal)
+ultralytics>=8.3           # YOLO models + (Phase 3) ByteTrack. License: AGPL-3.0
+coremltools>=8.0           # export to Core ML for the Neural Engine
+
+# Phase 3 — tracking
+scipy>=1.11               # Hungarian algorithm for track assignment
+
+# Open vocabulary + scene
+pyobjc-framework-Vision>=11.0 ; sys_platform == "darwin"   # Apple scene classifier (and OCR in Phase 6)
+pyobjc-framework-Quartz>=11.0 ; sys_platform == "darwin"
+
+# Phase 4 — HUD interface (Qt). Phase 5 pose uses YOLO11n-pose (ultralytics, above);
+# Phase 6 OCR uses Apple Vision (above); Phase 7 uses sqlite3 from the standard library.
+PySide6>=6.8
+open_clip_torch>=2.24
+
+# Dev / testing
+pytest>=8.0
+
+# Optional Claude layer (argus run --ask-claude): online, uses API credits
+anthropic>=2.23
+pydantic>=2.0

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# big or personal stuff
+/captures/
+/data/
+/footage/
+/models/
+*.mlpackage
+*.pt
+*.mp4
+*.mov

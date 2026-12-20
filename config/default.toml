@@ -1,0 +1,32 @@
+# argus default config. anything here can be overridden on the command line (argus run --help)
+
+[capture]
+# "iphone" (continuity camera), "facetime" (built-in cam), a camera index like 0, or a video file path
+source = "iphone"
+width = 1920
+height = 1080
+fps = 30
+# newest frame wins so it never lags. set false to process every frame of a video
+drop_frames = true
+# video files only: play at real speed (true) or as fast as possible (false)
+realtime_playback = true
+loop_video = false
+
+[detection]
+enabled = true
+model = "yolo11n"        # nano, fastest. "yolo11s" is more accurate but ~2.5x slower
+backend = "coreml"       # "coreml" (neural engine), "mps" (gpu) or "cpu"
+confidence = 0.35        # hide anything less sure than this
+iou = 0.5                # overlap for merging duplicate boxes
+imgsz = 640
+# second model that can name way more stuff, runs on the gpu alongside
+open_vocab = true
+open_vocab_model = "yoloe-11s-seg-pf"
+
+[display]
+window_title = "ARGUS // LIVE"
+fullscreen = false
+show_telemetry = true
+
+[storage]
+snapshot_dir = "captures"
