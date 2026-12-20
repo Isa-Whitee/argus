@@ -18,7 +18,7 @@ pyobjc-framework-Quartz>=11.0 ; sys_platform == "darwin"
 
 # Phase 4 — HUD interface (Qt). Phase 5 pose uses YOLO11n-pose (ultralytics, above);
 # Phase 6 OCR uses Apple Vision (above); Phase 7 uses sqlite3 from the standard library.
-PySide6>=6.8
+PySide6>=6.8,<6.12
 open_clip_torch>=2.24
 
 # Dev / testing
