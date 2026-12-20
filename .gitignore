@@ -14,3 +14,4 @@ __pycache__/
 *.pt
 *.mp4
 *.mov
+!media/*.mp4

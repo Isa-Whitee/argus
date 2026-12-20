@@ -6,6 +6,13 @@ fighter-jet style overlay on top. everything runs locally, no cloud, no paid API
 
 named after argus panoptes, the giant from greek myth with a hundred eyes.
 
+![argus running on a rainy seattle street](media/demo.gif)
+
+this is argus overlaid on someone else's footage for now:
+["Seattle Rainy Day Walk in Downtown"](https://www.youtube.com/watch?v=GCQfnkvvPGQ) by
+[4K Nature and City Walks](https://www.youtube.com/@4KNatureandCityWalks) on youtube. all credit for the video goes to them.
+30 second clip [here](media/demo_seattle.mp4). i'll be adding my own footage soon.
+
 ## what it does
 
 - detects 80 kinds of objects with YOLO on the neural engine, plus ~4,500 more with an open-vocab model
