@@ -20,10 +20,7 @@ runs at about 30 fps on an M2 air (~13 ms per frame).
 
 ## what it won't do
 
-- read number plates
-- identify people
-- guess anyone's mood or weight
-- control anything. it just watches
+- Won't do anything unethical so don't get any bright (or dim in this case) ideas.
 
 ## running it
 
