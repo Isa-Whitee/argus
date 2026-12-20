@@ -1,0 +1,183 @@
+{
+ "tor_f0045_4.png": [
+  "red"
+ ],
+ "tor_f0045_5.png": [
+  null
+ ],
+ "tor_f0045_6.png": [
+  "red",
+  null
+ ],
+ "tor_f0090_4.png": [
+  "red"
+ ],
+ "tor_f0090_5.png": [
+  null
+ ],
+ "tor_f0090_6.png": [
+  "red",
+  null
+ ],
+ "tor_f0135_4.png": [
+  "red"
+ ],
+ "tor_f0135_5.png": [
+  null
+ ],
+ "tor_f0135_6.png": [
+  "red",
+  null
+ ],
+ "tor_f0180_4.png": [
+  "red"
+ ],
+ "tor_f0180_5.png": [
+  null
+ ],
+ "tor_f0180_6.png": [
+  "red",
+  null
+ ],
+ "tor_f0225_4.png": [
+  "red"
+ ],
+ "tor_f0225_5.png": [
+  null
+ ],
+ "tor_f0225_6.png": [
+  "red",
+  null
+ ],
+ "tor_f0225_8.png": [
+  "yellow",
+  null
+ ],
+ "tor_f0270_4.png": [
+  "red"
+ ],
+ "tor_f0270_5.png": [
+  null
+ ],
+ "tor_f0270_6.png": [
+  "red",
+  null
+ ],
+ "tor_f0270_8.png": [
+  "yellow"
+ ],
+ "tor_f0270_9.png": [
+  "yellow"
+ ],
+ "tor_f0315_5.png": [
+  null
+ ],
+ "tor_f0315_6.png": [
+  "red",
+  null
+ ],
+ "tor_f0315_8.png": [
+  "red",
+  null
+ ],
+ "tor_f0315_9.png": [
+  "red"
+ ],
+ "tor_f0360_8.png": [
+  "red"
+ ],
+ "tor_f0360_9.png": [
+  "red"
+ ],
+ "tor_f0360_12.png": [
+  "red"
+ ],
+ "tor_f0405_12.png": [
+  "red"
+ ],
+ "tor_f0450_17.png": [
+  "green"
+ ],
+ "tor_f0450_18.png": [
+  "green"
+ ],
+ "tor_f0450_19.png": [
+  null
+ ],
+ "sea_f0060_2.png": [
+  "red"
+ ],
+ "sea_f0060_16.png": [
+  "red"
+ ],
+ "sea_f0120_2.png": [
+  "red"
+ ],
+ "sea_f0120_16.png": [
+  "red"
+ ],
+ "sea_f0180_2.png": [
+  "red"
+ ],
+ "sea_f0180_16.png": [
+  "red"
+ ],
+ "sea_f0240_2.png": [
+  "red",
+  null
+ ],
+ "sea_f0240_45.png": [
+  null
+ ],
+ "sea_f1260_131.png": [
+  null
+ ],
+ "sea_f1260_132.png": [
+  null,
+  "red"
+ ],
+ "sea_f1320_132.png": [
+  null
+ ],
+ "sea_f1320_135.png": [
+  "green"
+ ],
+ "sea_f1380_131.png": [
+  null
+ ],
+ "sea_f1560_157.png": [
+  "yellow"
+ ],
+ "sea_f1620_157.png": [
+  "red"
+ ],
+ "sea_f1680_157.png": [
+  "red"
+ ],
+ "sea_f1680_163.png": [
+  "red",
+  null
+ ],
+ "sea_f1740_157.png": [
+  "red"
+ ],
+ "sea_f2520_205.png": [
+  null
+ ],
+ "sea_f2580_211.png": [
+  null,
+  "red"
+ ],
+ "sea_f2640_211.png": [
+  null,
+  "red"
+ ],
+ "sea_f2700_211.png": [
+  null,
+  "red"
+ ],
+ "sea_f3000_229.png": [
+  null,
+  "red"
+ ]
+}
