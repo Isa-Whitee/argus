@@ -2,7 +2,8 @@
 
 a real-time vision HUD that runs on my macbook air, using my iphone as the camera.
 it finds cars, people, traffic lights, signs and text, tracks them, and draws a
-fighter-jet style overlay on top. everything runs locally, no cloud, no paid APIs.
+fighter-jet style overlay on top. everything runs locally by default.
+there's an optional claude layer (`--ask-claude`) that goes online and uses API credits, but it's off unless you turn it on.
 
 named after argus panoptes, the giant from greek myth with a hundred eyes.
 
